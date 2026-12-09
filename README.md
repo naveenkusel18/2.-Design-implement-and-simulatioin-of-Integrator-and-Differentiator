@@ -13,7 +13,7 @@ S.No	Name of the Apparatus	Range	Quantity
 7.	Capacitors	0.1µF,0.01µF	1
 8.	Connecting wires and probes	As required	
 9.  LT SPICE software
-
+ 
 **THEORY:**
 
 **INTEGRATOR**
