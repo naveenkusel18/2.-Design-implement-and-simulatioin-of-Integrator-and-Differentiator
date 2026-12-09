@@ -80,7 +80,7 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 **DIFFERENTIATOR:**
   **CIRCUIT DIAGRAM**
 
-<img width="852" height="1280" alt="image" src="https://github.com/user-attachments/assets/44a8b36f-4058-49f7-8d2c-ec3e8ff00728" />
+<img width="1280" height="819" alt="image" src="https://github.com/user-attachments/assets/fa5cb3b6-fd0b-45d8-8848-de3fa83e40b2" />
 
   **MODEL GRAPH:**
 
